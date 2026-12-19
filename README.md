@@ -1,59 +1,52 @@
-# NewApp
+<a href="https://mohamed-osama-ai.vercel.app">
+  <img src="docs/preview/journey.webp" alt="Scrolling the home page through its five stages: Sense, Understand, Simulate, Decide, Learn" width="100%">
+</a>
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.2.0.
+# Mohamed Osama — AI Engineer
 
-## Development server
+Portfolio of an AI engineer working on applied machine learning and intelligent systems.
 
-To start a local development server, run:
+**[Open the live site →](https://mohamed-osama-ai.vercel.app)** The 3D scenes and motion only run there; the pictures here are captures of it.
 
-```bash
-ng serve
-```
+> **About this repository:** it holds the first version of the site's source code, from September 2026. The site you see today was redesigned since, and its source is in a private repository.
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+## The design
 
-## Code scaffolding
+The site is one journey. The home page shows how data becomes a decision in five stages: **Sense, Understand, Simulate, Decide, Learn**. Each page after it is a stop with its own 3D scene and its own colour. The look is *Oxidized Titanium*: machined metal with heat-tint colours, on oil black or pearl.
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+| Dark | Light |
+| :---: | :---: |
+| ![Home page, dark theme](docs/preview/home-dark.webp) | ![Home page, light theme](docs/preview/home-light.webp) |
+| **Simulate: the possible outcomes** | **Skills: a map of tools** |
+| ![Simulate stage with branching paths](docs/preview/stage-simulate.webp) | ![Skills page scene](docs/preview/skills.webp) |
+| **Experience: a road through gates** | **Projects** |
+| ![Experience page scene](docs/preview/experience.webp) | ![Project cards](docs/preview/projects.webp) |
+| **Arabic, right to left** | **Arabic on a phone-sized screen** |
+| ![Home page in Arabic](docs/preview/home-arabic.webp) | <img src="docs/preview/mobile-arabic.webp" alt="Home page in Arabic at phone width" width="200"> |
 
-```bash
-ng generate component component-name
-```
+## Pages
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+| Page | What is there |
+| :--- | :--- |
+| [Home](https://mohamed-osama-ai.vercel.app/home) | Who I am, and the five stages |
+| [About](https://mohamed-osama-ai.vercel.app/about) | Background, studies and how I work |
+| [Skills](https://mohamed-osama-ai.vercel.app/skills) | Tools, and what I can build with evidence for each area |
+| [Experience](https://mohamed-osama-ai.vercel.app/experience) | Teaching and community leadership |
+| [Projects](https://mohamed-osama-ai.vercel.app/projects) | 21 projects, each with its own page: problem, solution, results and limits |
+| [Credentials](https://mohamed-osama-ai.vercel.app/credentials) | Training, certificates and competitions |
+| [Contact](https://mohamed-osama-ai.vercel.app/contact) | Email, LinkedIn and resume |
 
-```bash
-ng generate --help
-```
+Press <kbd>Ctrl</kbd> + <kbd>K</kbd> to search every page and project, in English or Arabic.
 
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
+## Running the first version
 
 ```bash
-ng e2e
+npm ci
+npm start
 ```
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+It opens at `http://localhost:4200`. It is built with Angular 22, with an Express and MongoDB API in `Backend/`.
 
-## Additional Resources
+## Contact
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+[Portfolio](https://mohamed-osama-ai.vercel.app/contact) · [LinkedIn](https://www.linkedin.com/in/mohamedosama-ai) · [GitHub](https://github.com/Mohamed-Osama-ai7)
